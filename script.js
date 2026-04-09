@@ -2501,98 +2501,98 @@ const certificateData = {
 
     badges: [
         { 
-            url: 'c:/Users/kanishga.s/Downloads/Screenshot_5-4-2026_205155_www.skillrack.com.jpeg', 
+            url: 'Images/New folder/Screenshot_5-4-2026_205155_www.skillrack.com.jpeg', 
             title: 'Java  Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'c:/Users/kanishga.s/Downloads/Screenshot_5-4-2026_205217_www.skillrack.com.jpeg', 
+            url: 'Images/New folder/Screenshot_5-4-2026_20549_www.skillrack.com.jpeg', 
             title: 'C programming Hands On Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'c:/Users/kanishga.s/Downloads/Screenshot_5-4-2026_205232_www.skillrack.com.jpeg', 
+            url: 'Images/New folder/Screenshot_5-4-2026_205232_www.skillrack.com.jpeg', 
             title: 'Java 50 very Easy Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'c:/Users/kanishga.s/Downloads/Screenshot_5-4-2026_205248_www.skillrack.com.jpeg', 
+            url: 'Images/New folder/Screenshot_5-4-2026_205248_www.skillrack.com.jpeg', 
             title: 'SQL Basics', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'c:/Users/kanishga.s/Downloads/Screenshot_5-4-2026_20533_www.skillrack.com.jpeg', 
+            url: 'Images/New folder/Screenshot_5-4-2026_20533_www.skillrack.com.jpeg', 
             title: 'Bronze Medal 100 Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'c:/Users/kanishga.s/Downloads/Screenshot_5-4-2026_205340_www.skillrack.com.jpeg', 
+            url: 'Images/New folder/Screenshot_5-4-2026_205340_www.skillrack.com.jpeg', 
             title: 'C 50 very Easy Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack string.jpg', 
+            url: 'Images/skillrack string.jpg', 
             title: 'C string Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack python.jpg', 
+            url: 'Images/skillrack python.jpg', 
             title: 'Python easy challenge Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack nested loops.jpg', 
+            url: 'Images/skillrack nested loops.jpg', 
             title: 'C loops  Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack nested if else.jpg', 
+            url: 'Images/skillrack nested if else.jpg', 
             title: 'C nested if Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack matrix.jpg', 
+            url: 'Images/skillrack matrix.jpg', 
             title: 'C matrix Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack loops.jpg', 
+            url: 'Images/skillrack loops.jpg', 
             title: 'C Loop  Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack kickstart.jpg', 
+            url: 'Images/skillrack kickstart.jpg', 
             title: 'Kickstart Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack input output.jpg', 
+            url: 'Images/skillrack input output.jpg', 
             title: ' C Input Output Badge', 
             org: 'Skillrack', 
             date: '2024', 
@@ -2600,14 +2600,14 @@ const certificateData = {
         },
        
         { 
-            url: 'd:/all certificates/all certificates/skillrack if else.jpg', 
+            url: 'Images/skillrack if else.jpg', 
             title: 'C if else Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack c intro.jpg', 
+            url: 'Images/skillrack c intro.jpg', 
             title: ' C Intro Badge', 
             org: 'Skillrack', 
             date: '2024', 
@@ -2615,28 +2615,28 @@ const certificateData = {
         },
        
         { 
-            url: 'd:/all certificates/all certificates/skillrack bronze 300.jpg', 
+            url: 'Images/skillrack bronze 300.jpg', 
             title: 'Bronze 300 Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack bronze 200.jpg', 
+            url: 'Images/skillrack bronze 200.jpg', 
             title: 'Bronze 200 Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/skillrack arithmetic operators.jpg', 
+            url: 'Images/skillrack arithmetic operators.jpg', 
             title: 'C Arithmetic Operators Badge', 
             org: 'Skillrack', 
             date: '2024', 
             badge: 'Skill Badge' 
         },
         { 
-            url: 'd:/all certificates/all certificates/c problem solving certificate.jpg', 
+            url: 'Images/c problem solving certificate.jpg', 
             title: 'C Problem Solving Badge', 
             org: 'Skillrack', 
             date: '2024', 
