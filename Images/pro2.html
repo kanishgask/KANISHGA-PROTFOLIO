@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="stylepro.css">
+    <title>KANISHGA Portfolio</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                KANISHGA <span>SHANMUGAM</span>
+            </div>
+            <div class="links">
+                <div class="link"><a href="#home">Home</a></div>
+                <div class="link"><a href="#about">About</a></div>
+                <div class="link"><a href="#skills">Skills</a></div>
+
+                <div class="link"><a href="#certificates">Certificates</a></div>
+                <div class="link"><a href="#contact">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+    <section id="home">
+        <div class="main-container">
+            <div class="image">
+                <a href="d:\all certificates\all certificates\kanishga photo profile.jpg" target="_blank">
+                    <img src="d:\all certificates\all certificates\kanishga photo profile.jpg" alt="KANISHGA SHANMUGAM">
+                </a>
+            </div>
+
+
+
+            <div class="content">
+                <h1>Hey, I'm <span>KANISHGA SHANMUGAM</span></h1>
+                <div class="typewriter">
+                    <span class="typewriter-text"></span>
+                    <label for="">|</label>
+                </div>
+                <p>Hello, and welcome to my portfolio! I’m Kanishga shanmugam, an aspiring Computer Science Engineer
+                    with a
+                    passion for technology and innovation. I’m currently pursuing my major at Rajalakshmi Institute of
+                    Technology, and I'm always exploring ways to leverage my skills in Cloud Computing, Full-Stack Web
+                    Development, and UI/UX Design to build impactful, user-friendly solutions..</p>
+                <div class="social-links">
+                    <a href="https://github.com/kanishgask"><i class="fa-brands fa-github"></i></a>
+
+
+                    <a href="https://www.linkedin.com/in/kanishga-shanmugam-7211a7283"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://leetcode.com/u/S_kanishga"><i class="fa-solid fa-code"></i></a>
+
+                    <a href="https://www.credly.com/users/kanishga-s"><i class="fa-solid fa-certificate"></i></a>
+                    <a href="http://www.skillrack.com/profile/474922/011fda50cff2bc23208dd89ece62d3caec6a9224">
+                        <i class="fa-solid fa-puzzle-piece"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="btn">
+                    <button>Hire Me</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .about-container {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Segoe UI', sans-serif;
+            padding: 2rem;
+            border-radius: 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .about-container h1 {
+            color: #077b32;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .about-container .intro {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        .section {
+            background-color: #111;
+            border: 1px solid #077b32;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .section h2 {
+            margin: 0;
+            padding: 1rem;
+            cursor: pointer;
+            font-size: 1.2rem;
+            background-color: #077b32;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-content {
+            padding: 1rem;
+            display: none;
+            background-color: #1a1a1a;
+            color: #ccc;
+        }
+
+        .section-content.open {
+            display: block;
+        }
+
+        .section-content ul {
+            padding-left: 1.2rem;
+        }
+
+        .section-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .icon {
+            transition: transform 0.3s ease;
+        }
+
+        .icon.rotate {
+            transform: rotate(90deg);
+        }
+
+        strong {
+            color: #077b32;
+        }
+    </style>
+
+    <div class="about-container">
+        <h1>About Me</h1>
+
+        <div class="intro">
+            Hello, I’m <strong>Kanishga</strong>—a computer‑science engineer with a CGPA of 9.1 who thrives at the
+            crossroads of
+            full‑stack development, cloud computing, UI/UX design, and cybersecurity. My journey spans multiple
+            internships and
+            real‑world projects, from building a secure multicloud management platform powered by machine‑learning
+            models to designing
+            REDCROSS Connect, a blood‑donation system, and an AI‑driven mental‑health monitoring tool.
+        </div>
+
+        <div class="section">
+            <h2 onclick="toggleSection(this)">
+                Skills & Tools
+                <i class="fa-solid fa-chevron-right icon"></i>
+            </h2>
+            <div class="section-content">
+                <ul>
+                    <li>Languages: C, C++, Python, Java, SQL</li>
+                    <li>Frameworks: React, Node.js, Express</li>
+                    <li>Tools: Figma, GitHub, MongoDB, Power BI</li>
+                    <li>Cloud: Google Cloud Platform (21 badges), AWS (simulation project)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 onclick="toggleSection(this)">
+                Achievements
+                <i class="fa-solid fa-chevron-right icon"></i>
+            </h2>
+            <div class="section-content">
+                <ul>
+                    <li>Solved 1,000+ problems on SkillRack</li>
+                    <li>Won multiple coding & math competitions</li>
+                    <li>Participated in national hackathons and paper presentations</li>
+                    <li>Completed internships with Accenture, Deloitte, TechnoHacks, and more</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 onclick="toggleSection(this)">
+                Projects
+                <i class="fa-solid fa-chevron-right icon"></i>
+            </h2>
+            <div class="section-content">
+                <ul>
+                    <li>REDCROSS Connect – Blood Donation Management System</li>
+                    <li>AI-Powered Mental Health Monitoring System</li>
+                    <li>Secure Multicloud Management Using ML Models</li>
+                    <li>Steganography-based Secure Data Hiding</li>
+                    <li>Food Delivery App (UI/UX Design)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 onclick="toggleSection(this)">
+                Career Goals
+                <i class="fa-solid fa-chevron-right icon"></i>
+            </h2>
+            <div class="section-content">
+                <p>
+                    I aspire to work in innovative environments where I can apply my engineering mindset, develop
+                    scalable tech
+                    solutions, and grow as a full-stack/cloud developer. I aim to contribute to projects that make
+                    real-world impact
+                    while constantly evolving my skills in AI, data science, and cybersecurity.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleSection(header) {
+            const content = header.nextElementSibling;
+            const icon = header.querySelector('.icon');
+            content.classList.toggle('open');
+            icon.classList.toggle('rotate');
+        }
+    </script>
+
+
+    <!-- Separate Skills Section/Page -->
+    <section id="skills-page">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <!-- Skill 1: HTML -->
+            <div class="skill">
+                <h3>HTML</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="90"></div>
+                </div>
+                <p>90%</p>
+            </div>
+
+            <!-- Skill 2: CSS -->
+            <div class="skill">
+                <h3>CSS</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="85"></div>
+                </div>
+                <p>85%</p>
+            </div>
+
+            <!-- Skill 3: Java -->
+            <div class="skill">
+                <h3>Java</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="90"></div>
+                </div>
+                <p>90%</p>
+            </div>
+
+            <!-- Skill 4: JavaScript -->
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="75"></div>
+                </div>
+                <p>75%</p>
+            </div>
+
+            <!-- Skill 5: C++ -->
+            <div class="skill">
+                <h3>C++</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="85"></div>
+                </div>
+                <p>85%</p>
+            </div>
+
+            <!-- Skill 6: C -->
+            <div class="skill">
+                <h3>C</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="85"></div>
+                </div>
+                <p>85%</p>
+            </div>
+
+            <!-- Skill 7: Python -->
+            <div class="skill">
+                <h3>Python</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="80"></div>
+                </div>
+                <p>80%</p>
+            </div>
+
+            <!-- Skill 8: Data Structures -->
+            <div class="skill">
+                <h3>Data Structures</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="70"></div>
+                </div>
+                <p>90%</p>
+            </div>
+
+            <!-- Skill 9: MongoDB -->
+            <div class="skill">
+                <h3>MongoDB</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="85"></div>
+                </div>
+                <p>85%</p>
+            </div>
+
+            <!-- Skill 10: SQL -->
+            <div class="skill">
+                <h3>SQL</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="65"></div>
+                </div>
+                <p>65%</p>
+            </div>
+
+            <!-- Skill 11: React -->
+            <div class="skill">
+                <h3>React</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="80"></div>
+                </div>
+                <p>80%</p>
+            </div>
+
+            <!-- Skill 12: Node.js -->
+            <div class="skill">
+                <h3>Node.js</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="75"></div>
+                </div>
+                <p>75%</p>
+            </div>
+
+            <!-- Skill 13: Express.js -->
+            <div class="skill">
+                <h3>Express.js</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="70"></div>
+                </div>
+                <p>70%</p>
+            </div>
+
+            <!-- Skill 14: Git -->
+            <div class="skill">
+                <h3>Git</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="85"></div>
+                </div>
+                <p>85%</p>
+            </div>
+
+            <!-- Skill 15: Docker -->
+            <div class="skill">
+                <h3>Docker</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="60"></div>
+                </div>
+                <p>60%</p>
+            </div>
+
+            <!-- Skill 16: AWS -->
+            <div class="skill">
+                <h3>AWS</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="70"></div>
+                </div>
+                <p>70%</p>
+            </div>
+
+            <!-- Skill 17: Firebase -->
+            <div class="skill">
+                <h3>Firebase</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="65"></div>
+                </div>
+                <p>65%</p>
+            </div>
+
+            <!-- Skill 18: MongoDB -->
+            <div class="skill">
+                <h3>MongoDB</h3>
+                <div class="progress-bar">
+                    <div class="progress" data-progress="75"></div>
+                </div>
+                <p>75%</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include the Script for Progress Bar Animation -->
+    <script>
+        window.addEventListener('load', () => {
+            const progressBars = document.querySelectorAll('.progress');
+            progressBars.forEach((bar) => {
+                const progressValue = bar.getAttribute('data-progress');
+                bar.style.width = `${progressValue}%`;
+            });
+        });
+    </script>
+
+
+
+
+
+
+    <section id="certificates" class="certificates-section">
+        <h2>📜 My Certifications</h2>
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('courses')">Courses</button>
+            <button class="tab" onclick="showTab('internships')">Internships</button>
+            <button class="tab" onclick="showTab('participation')">Participation</button>
+            <button class="tab" onclick="showTab('awards')">Awards</button>
+            <button class="tab" onclick="showTab('badges')">Skill Badges</button>
+        </div>
+
+        <!-- Course Certificates -->
+        <div id="courses" class="tab-content active">
+            <h3>📘 Course Certificates</h3>
+            <div class="gallery">
+                <img src="d:\all certificates\all certificates\c certificate.jpg" alt="C Programming">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\33670690EDADD7B31F4911ECA0438410\WhatsApp Image 2025-05-15 at 11.11.00_f0fc3e18.jpg"
+                    alt="C++ Programming">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\8E917A4B62F21B33A7B2EC67F5401D10\WhatsApp Image 2025-05-15 at 11.10.59_a49ceac5.jpg"
+                    alt="Java & OOPs">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\9A1EDA085A9C1D32949A40F273A2660F\WhatsApp Image 2025-05-15 at 11.11.21_22158982.jpg"
+                    alt="Python">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\FD718F06119EF901E6BE8F5B3070A092\WhatsApp Image 2025-05-15 at 11.11.20_74643c19.jpg"
+                    alt="Oops">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\12C9DBF613D037AFCF98830522EFBEA0\WhatsApp Image 2025-05-15 at 11.24.54_c30533ef.jpg"
+                    alt="HTML">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\971268CF64A8008AF1861C440B15CC29\WhatsApp Image 2025-05-15 at 11.14.58_6764e7bf.jpg"
+                    alt="CSS">
+
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\2016CD1533BB94B303B2AD39E83B8C6D\WhatsApp Image 2025-05-15 at 11.22.15_b73dfe8b.jpg"
+                    alt="Data Structures">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\C0D8CDAA197EA7631944952262479FCF\WhatsApp Image 2025-05-15 at 11.24.53_d4c55ef2.jpg"
+                    alt="DBMS">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\FACF0D259BA19CC7C5E9B8DE334F568C\WhatsApp Image 2025-05-15 at 11.14.57_8a206aaa.jpg"
+                    alt="Operating Systems">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\2909D50F85232F5BE9F5750E2A517AAD\WhatsApp Image 2025-05-15 at 11.24.52_f5c4e00d.jpg"
+                    alt="AI">
+
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\298206A1380E2CA9B7C92E73C86AA0CA\WhatsApp Image 2025-05-15 at 11.11.21_99d4ec45.jpg"
+                    alt="NLP">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\E5F1672A5BDEBB43F17D5E192427961E\WhatsApp Image 2025-05-15 at 11.20.36_f021d33a.jpg"
+                    alt="MongoDB">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQG1g6WCQdC26A/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1731566690509?e=1750896000&v=beta&t=r3jM4JeJLQonN6QMXYO2GK0HiIpStofKtWJmMAM7X60"
+                    alt="Code gallata">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\2639E1BF7DD7DB15A6C93733BEC40C8A\WhatsApp Image 2025-05-15 at 11.11.21_de3f9fdf.jpg"
+                    alt="Image Recognition">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGYtHAB1EHvZA/feedshare-shrink_1280/B56ZSmqjVXHEAo-/0/1737962960823?e=1750896000&v=beta&t=twr74jftcA8EzGVZAyU-9d2CFj1jmA2EfTA0HfkrZcQ"
+                    alt="Cybersecurity">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGYtHAB1EHvZA/feedshare-shrink_1280/B56ZSmqjVXHEAo-/0/1737962960823?e=1750896000&v=beta&t=twr74jftcA8EzGVZAyU-9d2CFj1jmA2EfTA0HfkrZcQ"
+                    alt="Cybersecurity">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\EAE23E5CC98F4632F8D8C0E9D7B1A7F0\WhatsApp Image 2025-05-20 at 11.22.35_cb5da76b.jpg"
+                    alt="Design thinking ">
+            </div>
+        </div>
+
+        <!-- Internship Certificates -->
+        <div id="internships" class="tab-content">
+            <h3>💼 Internship Certificates</h3>
+            <div class="gallery">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEGh1sdqfPfLQ/feedshare-shrink_2048_1536/B56ZWkKrBmGoAo-/0/1742216016962?e=1750896000&v=beta&t=gUk8a8GaOAx677unewoDp0aaU4CKORWejCJCyDw8Cdg"
+                    alt="AICTE Cybersecurity">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFktkgfcxuwRQ/feedshare-shrink_1280/B56ZRIzvA_GQAk-/0/1736388312187?e=1750896000&v=beta&t=v7SzMnbruMo8AnIvJ0x0OkJtrbMiRWCgz9voiVS1U24"
+                    alt="InternPe Web Dev">
+                <img src="https://media.licdn.com/dms/image/v2/D4E22AQGcP25Md4X0gg/feedshare-shrink_800/feedshare-shrink_800/0/1722003423305?e=1750896000&v=beta&t=IJ-73ue-GpiTYoOumc1zBugUtwdGY2njLitsFqhc6yY"
+                    alt="Sparks Foundation Web Dev">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFv-QRW8uvwLw/feedshare-shrink_1280/B56ZWnlLyfHsAk-/0/1742273299908?e=1750896000&v=beta&t=OIIx35uU0_m9FzFO502WqHgfPe30fUDQvrafP91Cais"
+                    alt="Agnivra space internship ">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFyPPN09w9yTg/feedshare-shrink_800/feedshare-shrink_800/0/1733580708878?e=1750896000&v=beta&t=uEL1zfeUTmyew1rgopHr2rDxfHM67MFw-kcCO_pWJqI"
+                    alt="UI/UX Internship">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEeDnw9vuqwXg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1717491970452?e=1750896000&v=beta&t=NvEuTno_dKy-GPquh7UJWvGBgZfg8zKjA0UjIHvbV-o"
+                    alt="CodSoft Python">
+
+
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\11DC10BE9A057AB47EAE65C504D14F0E\WhatsApp Image 2025-05-20 at 11.07.41_97dfbe35.jpg"
+                    alt="AWS Solutions Architect">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\E5EA6F8A20E3FEF83AB617494BC37D80\WhatsApp Image 2025-05-20 at 11.08.21_53773b4d.jpg"
+                    alt="Power Bi Internship">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\664129A357E9645AC9383ACBBDFFFC1A\WhatsApp Image 2025-05-20 at 11.09.30_97dc3fda.jpg"
+                    alt="Accenture Data analytics">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\E086B3472C8D4EF542107A312C40F8B9\WhatsApp Image 2025-05-20 at 11.11.01_8d5ef44a.jpg"
+                    alt="Dellolite Data analytics">
+            </div>
+        </div>
+
+        <!-- Participation Certificates -->
+        <div id="participation" class="tab-content">
+            <h3>🏅 Participation</h3>
+            <div class="gallery">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEqcuPspgokgw/feedshare-shrink_800/feedshare-shrink_800/0/1700490870808?e=1750896000&v=beta&t=fVFtkuCegC8mVeFdo5idt89VSoxaUaASV2jyAghQDwc"
+                    alt="Chandrayaan 3">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\63012842172BA560B347AC515DE6C749\WhatsApp Image 2025-05-20 at 11.24.54_2a49099e.jpg"
+                    alt="Mathematical sequence">
+                <img src="https://media.licdn.com/dms/image/v2/D4D22AQG9ThngqlKo5Q/feedshare-shrink_800/feedshare-shrink_800/0/1709821006139?e=1750896000&v=beta&t=OQa8ALYk7ZtER6DIPdQx8---jcf6kZEtrs6q2fyW-oU"
+                    alt="Viksit bharat">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQELMbMIBp2CDA/feedshare-shrink_800/feedshare-shrink_800/0/1710853257536?e=1750896000&v=beta&t=WZ3noLQofrbXWtTItkaR9PsEVZmvpiFdaZY2FPU5bYM"
+                    alt="Power Bi workshop">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\B4D2370EF0E08011AA0E81391AD11D1F\WhatsApp Image 2025-05-20 at 11.29.51_f1b1b214.jpg"
+                    alt="Cit paper presetation ">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\B4D2370EF0E08011AA0E81391AD11D1F\WhatsApp Image 2025-05-20 at 11.29.51_f1b1b214.jpg"
+                    alt="Ilets preparation workshop ">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFDyaSkZWLZVQ/feedshare-shrink_800/feedshare-shrink_800/0/1733580754668?e=1750896000&v=beta&t=DiaraSK2FD6pDbL50mVAd4kF-xI9dVhi25eHL282Iz0"
+                    alt="Git github bootcamp">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFyPPN09w9yTg/feedshare-shrink_800/feedshare-shrink_800/0/1733580708878?e=1750896000&v=beta&t=uEL1zfeUTmyew1rgopHr2rDxfHM67MFw-kcCO_pWJqI"
+                    alt="FIGMA bootcamp">
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\258B47E1ABD7D55655672646E39C5AE1\WhatsApp Image 2025-05-20 at 11.36.37_7a450220.jpg"
+                    alt="Veltech paper presetation ">
+
+                <img src="c:\Users\kanishga.s\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\90840C17A59F0D5B8356B06F89DCCB17\WhatsApp Image 2025-05-20 at 11.42.22_2c2f2174.jpg"
+                    alt="SRM Certificate">
+            </div>
+
+        </div>
+
+        <!-- Skill Badges -->
+        <div id="badges" class="tab-content">
+            <h3>🛡️ Cloud & Skill Badges</h3>
+            <div class="gallery">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGUBX1DVSp--g/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1711301405440?e=1750896000&v=beta&t=dDpMqZgyWtt7wELNOd7huSh_TLGRfMz5mRfmlEDTONc"
+                    alt="Google Cloud Badge 1">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEPiXZB5VzMog/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1716043533319?e=1750896000&v=beta&t=3_HPgE8snnM8JM3r19bE11J0_dPTWqPzf4YWqM-hnZw"
+                    alt="Google Cloud Badge 2">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGucefJGtKBHQ/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462069?e=1750896000&v=beta&t=ZK4XfbN_-vfDdzN3m9WXHasWpBhDmtXUr4_mPkGPQXo"
+                    alt="Power BI Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQETtF-TIuDO9Q/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462834?e=1750896000&v=beta&t=xGbTHjW4V-oqDV9ZVJuAk1jRLZWEKiFmaktM89Veqxk"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFoXM-Z2kDv5g/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519461766?e=1750896000&v=beta&t=M44cGWib0NANxOeFzArhfDExFhh2-nOTS1WZWjFtRIk"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQF52y-7DLdDDw/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462040?e=1750896000&v=beta&t=Dxg_QAp5xqFt4i9VrhZJNVBWVzEjenuX35BgyhgzWWU"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGV9cQz1CDXhw/feedshare-shrink_800/feedshare-shrink_800/0/1729519462148?e=1750896000&v=beta&t=tsMCNO2t_FrnHmAsdCwdp24v3Hf_s2dwzVHlPSk52o0"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEAI5wakmVaQg/feedshare-shrink_800/feedshare-shrink_800/0/1729519463026?e=1750896000&v=beta&t=eARVDrxByzBJXhBx_4GB03zRrw-uXL9CaoeZSFyvk9U"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEBlF0gEQ883g/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462003?e=1750896000&v=beta&t=9k66msvow8ORi-ZaUcuSlOJCUbZ2SVcifT2Hjqzyv1U"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQG9qafLpvVLhw/feedshare-shrink_800/feedshare-shrink_800/0/1729519463231?e=1750896000&v=beta&t=zWqBHwaYOsVTTLeA5Z2L7hRkwKeRLaf609QgBdP03ao"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQERkREm6lwW_w/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462929?e=1750896000&v=beta&t=_j-KijSZhVdZnMItNLIrIOuy8AsInTVigX8yGs1l8pc"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGlIUOwfXVsMw/feedshare-shrink_800/feedshare-shrink_800/0/1729519462879?e=1750896000&v=beta&t=I4jqkApRHIL1vIdcr-LWL9QtKpBz-JM5j4DcbsASlHw"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQHsezSK4d6-ew/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462902?e=1750896000&v=beta&t=rto33yzvJTgzoYfM5UU3z4uGcLOwGj_nvZ7NXSkWnDk"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGhtC0U8GWNaA/feedshare-shrink_800/feedshare-shrink_800/0/1729519463380?e=1750896000&v=beta&t=RKNIGaC0LeDEwMtl3zyyOCPWY4BZykR5h5hNVOQQiG4"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQHzdQn-0PQNGw/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519463056?e=1750896000&v=beta&t=ygKUImkzAWHqXLvhhmU-fabvmGi2M4yor8gxRJ1Vt4A"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFRWjhnvkS8_g/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519463490?e=1750896000&v=beta&t=U16vERJGMTW1K8KmP654-HGxQIzfScH4hY0d1nVzGD4"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQHz6HK3MLc6jg/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519463467?e=1750896000&v=beta&t=AjleOIK1gnBK-BifEPXCCs19pGIDrj87BFRaHFWYQ7Q"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGucefJGtKBHQ/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462069?e=1750896000&v=beta&t=ZK4XfbN_-vfDdzN3m9WXHasWpBhDmtXUr4_mPkGPQXo"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQETtF-TIuDO9Q/feedshare-shrink_1280/feedshare-shrink_1280/0/1729519462834?e=1750896000&v=beta&t=xGbTHjW4V-oqDV9ZVJuAk1jRLZWEKiFmaktM89Veqxk"
+                    alt="SkillRack Badge">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFlf6nmS2ckRg/feedshare-shrink_1280/B56ZSmqjVrGsAk-/0/1737962960766?e=1750896000&v=beta&t=wQftePXTUpQ-N-OWuFB9Qf4fV1_w8-JnnNWpqlma4oo"
+                    alt="SkillRack Badge">
+                <img src="https://images.credly.com/size/680x680/images/1aa38026-5e9d-45f5-becc-288601568ad5/image.png"
+                    alt="SkillRack Badge">
+            </div>
+        </div>
+        <!-- Awards -->
+        <div id="awards" class="tab-content">
+            <h3>🏆 Awards & Achievements</h3>
+            <div class="gallery">
+
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEbCYUodqMvVA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1719722635068?e=1750896000&v=beta&t=BfL3rgsxQTna21FFmGtQ59GKDLyQzrWSBJCNB50rh2I"
+                    alt="WRCA Record">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQEFBja25UGjpA/feedshare-shrink_800/B56ZO_C3MnHIAg-/0/1734077020813?e=1750896000&v=beta&t=bHbWHFSOMBlcxy9XPZYlo5geH9d22zfDAl1YO9cV6pc"
+                    alt="School Topper">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQE-7WKzJsEjsA/feedshare-shrink_800/feedshare-shrink_800/0/1723822774491?e=1750896000&v=beta&t=jQ7F0bD_CofaJr6tF8dUFRJefYg4PJ9XkLpWAUd357A"
+                    alt="Throwball Winner">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQFRlySf97mPkw/feedshare-shrink_800/feedshare-shrink_800/0/1722690931882?e=1750896000&v=beta&t=K250zKELJxcc7KgWInS2XMiW198MsL5efi53oX2YMVM"
+                    alt="Essay Winner">
+                <img src="https://media.licdn.com/dms/image/v2/D4E22AQGEaYf2DMxAmg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1722003365405?e=1750896000&v=beta&t=INHTkN-uL7S7NTWME82HV2I7kLaaKfYJBxyBs0WQjgM"
+                    alt="Sudoku Winner">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQHfuSY9ujxYQQ/feedshare-shrink_800/feedshare-shrink_800/0/1716129963579?e=1750896000&v=beta&t=fZkmA-nkIXze5MFC1LdiiEmbNF30vWBa92qPARsStnE"
+                    alt="SQL Quiz 2nd">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGzmAMEDVcheA/feedshare-shrink_800/feedshare-shrink_800/0/1716129962342?e=1750896000&v=beta&t=3nuiEJM3rHpniL-sW_rH8CJmf-V8eb1KyDOJAzO-OvI"
+                    alt="Sequence 3rd">
+                <img src="https://media.licdn.com/dms/image/v2/D4E22AQEvQ_NoZysDsQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1722003365825?e=1750896000&v=beta&t=941YBFcN6rWO8Y1D3ABixa2SEKrFMG7nXW7KU_FJXSY"
+                    alt="SSN Math 3rd">
+                <img src="https://media.licdn.com/dms/image/v2/D5622AQGw-zZ6i0DfsQ/feedshare-shrink_800/B56ZWjrWltHQAg-/0/1742207806714?e=1750896000&v=beta&t=rZm-k_9-arICkV4zfHhUzYrOxozelMtPg31rTtGU0Dg"
+                    alt="SSN Math 3rd">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Contact Me</h2>
+                <p>If you have any questions or want to get in touch, feel free to reach out via the form below or visit
+                    me at my location.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>kanishga.s.2023.cse@ritchennai.edu.in</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p>6379984398</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Location</h3>
+                        <p>NO 17 mosque back side kovilpathagai avadi chennai 62</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Get In Touch</h3>
+                <form id="contact-form" action="#" method="POST">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="map-container">
+            <h3>Find Me Here</h3>
+            <!-- Embed Google Map iframe -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.201209263548!2d-74.00601538474559!3d40.712776979330836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a2fd1ec8b3b%3A0xa0eeb6270a3f5b90!2sNew%20York%20City%2C%20NY%2010007%2C%20USA"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="scriptpro.js"></script>
+</body>
+
+</html>
